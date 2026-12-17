@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="390" viewBox="0 0 880 390">
+<rect width="880" height="390" fill="#1d0f14"/>
+<text x="28" y="40" fill="#fff3ee" font-size="22" font-family="sans-serif" font-weight="bold">ARA 1349 · Theatre Atelier — scene load</text>
+<text x="28" y="64" fill="#ffb59d" font-size="13" font-family="sans-serif">"The Coral Lighthouse" · coral = minutes · amber = production load (0–100) · readiness 71/100</text>
+<text x="28" y="108" fill="#ffe9e2" font-size="14">Arrival at the harbour</text>
+<rect x="300" y="92" width="233" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="109" width="132" height="13" rx="6" fill="#ffb35c"/>
+<text x="541" y="106" fill="#ffd9cf" font-size="12">14 min · load 60</text>
+<text x="28" y="152" fill="#ffe9e2" font-size="14">The keeper's kitchen</text>
+<rect x="300" y="136" width="300" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="153" width="108" height="13" rx="6" fill="#ffb35c"/>
+<text x="608" y="150" fill="#ffd9cf" font-size="12">18 min · load 49</text>
+<text x="28" y="196" fill="#ffe9e2" font-size="14">Storm rehearsal</text>
+<rect x="300" y="180" width="200" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="197" width="183" height="13" rx="6" fill="#ffb35c"/>
+<text x="508" y="194" fill="#ffd9cf" font-size="12">12 min · load 83</text>
+<text x="28" y="240" fill="#ffe9e2" font-size="14">Letters never sent</text>
+<rect x="300" y="224" width="267" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="241" width="68" height="13" rx="6" fill="#ffb35c"/>
+<text x="575" y="238" fill="#ffd9cf" font-size="12">16 min · load 31</text>
+<text x="28" y="284" fill="#ffe9e2" font-size="14">Festival of lamps</text>
+<rect x="300" y="268" width="250" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="285" width="202" height="13" rx="6" fill="#ffb35c"/>
+<text x="558" y="282" fill="#ffd9cf" font-size="12">15 min · load 92</text>
+<text x="28" y="328" fill="#ffe9e2" font-size="14">First light</text>
+<rect x="300" y="312" width="167" height="13" rx="6" fill="#ff7a59"/>
+<rect x="300" y="329" width="112" height="13" rx="6" fill="#ffb35c"/>
+<text x="475" y="326" fill="#ffd9cf" font-size="12">10 min · load 51</text>
+</svg>
